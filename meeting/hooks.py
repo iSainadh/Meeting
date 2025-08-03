@@ -1,7 +1,7 @@
 app_name = "meeting"
 app_title = "Meeting"
 app_publisher = "Sainadh"
-app_description = "Meeting"
+app_description = "Prepare agenda, invite users and record minutes of meetings"
 app_email = "meeting@gmail.com"
 app_license = "mit"
 
